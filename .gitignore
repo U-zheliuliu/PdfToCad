@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# PyInstaller / 打包产物
+build/
+dist/
+*.spec
+PdfToCad_部署包_v1.0.0/
+PdfToCad_部署包_v1.0.0.zip
+
+# 转换与自测输出
+out_selftest/
+out_exe/
+输出/
+out/
+*.log
+
+# 本地设置
+.pdf2cad_gui.json
+*.lnk
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
